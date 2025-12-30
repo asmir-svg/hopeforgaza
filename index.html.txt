@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hope for Gaza - Emergency Relief Fund</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/peace-dove.png">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+<div class="container nav-container">
+<a href="#" class="logo">
+<img src="https://img.icons8.com/color/96/peace-dove.png" alt="Logo" style="height: 40px; margin-right: 10px;">
+<span>HOPE FOR GAZA</span>
+</a>
+<ul class="nav-menu">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">The Crisis</a></li>
+<li><a href="#mission">Our Mission</a></li>
+<li><a href="#donate" class="btn-nav">Donate Now</a></li>
+</ul>
+<button class="hamburger" id="hamburger">
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div class="container hero-container">
+<div class="hero-text">
+<h1>Urgent Aid for <span class="highlight">Gaza</span></h1>
+<p class="lead">Families in Gaza are facing starvation, bombardment, and displacement. Every minute counts. Your donation today provides immediate life-saving aid to those who have lost everything.</p>
+<div class="hero-buttons">
+<a href="#donate" class="btn btn-primary">Donate Now <i class="fas fa-heart"></i></a>
+<a href="#about" class="btn btn-secondary">Learn More <i class="fas fa-arrow-down"></i></a>
+</div>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1582211594533-268f4d6ebcc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Volunteer aid work">
+</div>
+</div>
+</section>
+
+<!-- Stats Bar -->
+<section class="stats-bar">
+<div class="container stats-container">
+<div class="stat">
+<h3 id="fundsRaised">€18,450</h3>
+<p>Raised of €50,000 Goal</p>
+<div class="progress-bar"><div class="progress-fill" style="width: 37%;"></div></div>
+</div>
+<div class="stat">
+<h3>187</h3>
+<p>Families Supported</p>
+</div>
+<div class="stat">
+<h3>42</h3>
+<p>Days Remaining</p>
+</div>
+</div>
+</section>
+
+<!-- About / The Crisis Section -->
+<section class="section about" id="about">
+<div class="container">
+<h2 class="section-title">The Humanitarian Catastrophe</h2>
+<div class="about-content">
+<div class="about-text">
+<p>Gaza is enduring one of the most severe humanitarian crises of our time. After years of blockade and recurrent military escalations, the population faces catastrophic conditions. Over 2.3 million people, including 1 million children, are trapped with minimal access to food, clean water, medicine, or safe shelter.</p>
+<p>Hospitals have been destroyed or lack basic supplies, water and sanitation systems are collapsing, and famine is imminent. Entire neighborhoods lie in ruins, leaving thousands of families without homes. The psychological trauma, especially among children, is profound and lasting. This is not just a political issue—it's a human crisis demanding an urgent humanitarian response.</p>
+</div>
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Community in need">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Mission / What We Do -->
+<section class="section mission" id="mission" style="background-color: #f8f9fa;">
+<div class="container">
+<h2 class="section-title">How Your Donation Helps</h2>
+<p class="section-subtitle">Your contribution delivers direct, tangible aid to 500 families in Gaza.</p>
+<div class="mission-cards">
+<div class="card">
+<div class="card-icon"><i class="fas fa-briefcase-medical"></i></div>
+<h3>Medicine & Medical Kits</h3>
+<p>Providing antibiotics, painkillers, trauma kits, and basic medical supplies to overwhelmed clinics and families.</p>
+</div>
+<div class="card">
+<div class="card-icon"><i class="fas fa-utensils"></i></div>
+<h3>Emergency Food Packs</h3>
+<p>Distributing nutritious food parcels containing rice, lentils, flour, oil, and canned goods to feed a family for one month.</p>
+</div>
+<div class="card">
+<div class="card-icon"><i class="fas fa-home"></i></div>
+<h3>Shelter & Warmth</h3>
+<p>Supplying weatherproof tents, thermal blankets, sleeping mats, and basic shelter materials for displaced families.</p>
+</div>
+<div class="card">
+<div class="card-icon"><i class="fas fa-tshirt"></i></div>
+<h3>Clothing & Essentials</h3>
+<p>Providing warm clothing, shoes, hygiene kits, and baby supplies to protect dignity and health.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Donation Section -->
+<section class="section donate" id="donate">
+<div class="container">
+<h2 class="section-title">Make a Difference Now</h2>
+<p class="section-subtitle">Select a donation amount or enter your own. 100% of your contribution goes directly to relief efforts.</p>
+
+<div class="donation-options">
+<button class="donation-amount" data-amount="25">€25</button>
+<button class="donation-amount" data-amount="50">€50</button>
+<button class="donation-amount active" data-amount="100">€100</button>
+<button class="donation-amount" data-amount="250">€250</button>
+<button class="donation-amount" data-amount="500">€500</button>
+</div>
+
+<div class="custom-amount">
+<label for="customAmount">Other Amount (€):</label>
+<input type="number" id="customAmount" placeholder="Enter amount" min="1">
+</div>
+
+<div class="donation-platforms">
+<h3>Choose Your Preferred Donation Method</h3>
+<div class="platform-cards">
+<!-- PayPal -->
+<a href="https://www.paypal.me/AsmirIslamagic" target="_blank" class="platform-card" id="paypal">
+<i class="fab fa-paypal"></i>
+<h4>Donate with PayPal</h4>
+<p>Send directly via PayPal.Me. Fast, secure, and works worldwide.</p>
+<span class="platform-link">Donate via PayPal <i class="fas fa-external-link-alt"></i></span>
+</a>
+<!-- Bank Transfer -->
+<a href="#bank-details" class="platform-card" id="bank">
+<i class="fas fa-university"></i>
+<h4>Bank Transfer (Revolut)</h4>
+<p>Direct SEPA transfer within EU. Fast and low fees.</p>
+<span class="platform-link">View Bank Details <i class="fas fa-chevron-right"></i></span>
+</a>
+<!-- Crypto -->
+<a href="#crypto-details" class="platform-card" id="crypto">
+<i class="fab fa-bitcoin"></i>
+<h4>Cryptocurrency</h4>
+<p>Donate Bitcoin, Ethereum, or other cryptocurrencies.</p>
+<span class="platform-link">View Crypto Wallets <i class="fas fa-chevron-right"></i></span>
+</a>
+</div>
+</div>
+
+<!-- Bank Details -->
+<div class="bank-details" id="bank-details">
+<h3><i class="fas fa-university"></i> Bank Transfer Information (SEPA)</h3>
+<p>Use these details for direct bank transfer within the EU. Transfers are usually instant and free.</p>
+<div class="details-box">
+<p><strong>Beneficiary Name:</strong> Asmir Islamagić</p>
+<p><strong>Bank Name:</strong> Revolut Bank UAB</p>
+<p><strong>IBAN:</strong> LT86 3250 0124 1714 7292</p>
+<p><strong>BIC/SWIFT:</strong> REVOLT21</p>
+<p><strong>Bank Address:</strong> Konstitucijos ave. 21B, 08130, Vilnius, Lithuania</p>
+<p><strong>Reference/Note:</strong> GAZA RELIEF [Your Name]</p>
+<p><em>After transferring, please email your receipt to <strong>asmir.99@gmail.com</strong> for confirmation and tracking.</em></p>
+</div>
+</div>
+
+<!-- Crypto Details -->
+<div class="bank-details" id="crypto-details" style="border-left-color: #f7931a; display: none;">
+<h3><i class="fab fa-bitcoin"></i> Cryptocurrency Donations</h3>
+<p>Send cryptocurrency to the following wallet addresses. For Binance Pay, use the provided ID.</p>
+<div class="details-box">
+<p><strong>Binance Pay ID:</strong> 54328846</p>
+<p><strong>Bitcoin (BTC) Address:</strong> <code style="font-size: 0.85rem; background: #f5f5f5; padding: 5px; border-radius: 4px; word-break: break-all;">bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh</code></p>
+<p><strong>Ethereum (ETH) Address:</strong> <code style="font-size: 0.85rem; background: #f5f5f5; padding: 5px; border-radius: 4px; word-break: break-all;">0x742d35Cc6634C0532925a3b844Bc9eEe0A3C5b84</code></p>
+<p><strong>USDT (TRC20) Address:</strong> <code style="font-size: 0.85rem; background: #f5f5f5; padding: 5px; border-radius: 4px; word-break: break-all;">TNSgVwvM5j3wL8RgFmL3pNcFfH5jXqDk6r</code></p>
+<p><em>For other cryptocurrencies or confirmation, please email <strong>asmir.99@gmail.com</strong>.</em></p>
+</div>
+</div>
+
+<p class="disclaimer"><small>*All funds are dedicated to Gaza relief. Bank transfer fees may apply depending on your bank. For transparency, major expenditures will be shared with donors upon request.</small></p>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="container footer-container">
+<div class="footer-info">
+<a href="#" class="logo">
+<img src="https://img.icons8.com/color/96/peace-dove.png" alt="Logo" style="height: 30px; margin-right: 10px;">
+<span>HOPE FOR GAZA</span>
+</a>
+<p>Hope for Gaza is a humanitarian initiative dedicated to providing immediate, direct aid to families in Gaza. Every donation makes a tangible difference.</p>
+<div class="social-links">
+<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+<div class="footer-links">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">The Crisis</a></li>
+<li><a href="#mission">Our Mission</a></li>
+<li><a href="#donate">Donate</a></li>
+</ul>
+</div>
+<div class="footer-contact">
+<h4>Contact & Transparency</h4>
+<p><i class="fas fa-envelope"></i> asmir.99@gmail.com</p>
+<p><i class="fas fa-file-invoice-dollar"></i> <a href="#donate" style="color: #ccc;">Financial Report Request</a></p>
+<p><small>&copy; <span id="currentYear"></span> Hope for Gaza. This is a humanitarian initiative. All donations are voluntary.</small></p>
+</div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+Style.css
+
+/* Reset & Base Styles */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Open Sans', sans-serif;
+line-height: 1.6;
+color: #333;
+background-color: #fff;
+}
+
+h1, h2, h3, h4 {
+font-family: 'Poppins', sans-serif;
+font-weight: 600;
+line-height: 1.3;
+margin-bottom: 1rem;
+}
+
+p {
+margin-bottom: 1rem;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+.container {
+width: 100%;
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+.btn {
+display: inline-block;
+padding: 12px 28px;
+border-radius: 50px;
+font-weight: 600;
+font-size: 1rem;
+cursor: pointer;
+transition: all 0.3s ease;
+border: none;
+text-align: center;
+}
+
+/* PALESTINIAN COLORS THEME */
+.btn-primary {
+background: linear-gradient(135deg, #007a3d 0%, #00612e 100%); /* Green */
+color: white;
+}
+
+.btn-primary:hover {
+background: linear-gradient(135deg, #00612e 0%, #004920 100%);
+transform: translateY(-3px);
+box-shadow: 0 10px 20px rgba(0, 97, 46, 0.2);
+}
+
+.btn-secondary {
+background-color: transparent;
+color: #ce1126; /* Red */
+border: 2px solid #ce1126;
+}
+
+.btn-secondary:hover {
+background-color: #ce1126;
+color: white;
+transform: translateY(-3px);
+}
+
+.section {
+padding: 80px 0;
+}
+
+.section-title {
+font-size: 2.5rem;
+text-align: center;
+margin-bottom: 1rem;
+color: #000000; /* Black */
+}
+
+.section-subtitle {
+text-align: center;
+font-size: 1.1rem;
+color: #666;
+max-width: 700px;
+margin: 0 auto 50px;
+}
+
+.highlight {
+color: #ce1126; /* Palestinian Red */
+}
+
+/* Navigation */
+.navbar {
+position: fixed;
+top: 0;
+width: 100%;
+background: rgba(255, 255, 255, 0.98);
+box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+z-index: 1000;
+padding: 15px 0;
+}
+
+.nav-container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+display: flex;
+align-items: center;
+font-weight: 700;
+font-size: 1.5rem;
+color: #000000;
+}
+
+.nav-menu {
+display: flex;
+list-style: none;
+}
+
+.nav-menu li {
+margin-left: 40px;
+}
+
+.nav-menu a {
+font-weight: 500;
+color: #444;
+transition: color 0.3s;
+padding: 5px 0;
+position: relative;
+}
+
+.nav-menu a:hover {
+color: #007a3d; /* Green */
+}
+
+.nav-menu a:hover::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 2px;
+background-color: #007a3d;
+}
+
+.btn-nav {
+background: linear-gradient(to right, #ce1126, #ef4135); /* Red gradient */
+color: white !important;
+padding: 8px 22px !important;
+border-radius: 50px;
+}
+
+.btn-nav:hover {
+background: linear-gradient(to right, #a50d1e, #ce1126);
+}
+
+.btn-nav:hover::after {
+display: none;
+}
+
+.hamburger {
+display: none;
+background: none;
+border: none;
+font-size: 1.8rem;
+color: #000;
+cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+padding-top: 150px;
+padding-bottom: 80px;
+background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+overflow: hidden;
+}
+
+.hero-container {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 50px;
+}
+
+.hero-text {
+flex: 1;
+}
+
+.hero h1 {
+font-size: 3.2rem;
+margin-bottom: 1.5rem;
+color: #000;
+}
+
+.hero .lead {
+font-size: 1.3rem;
+color: #555;
+margin-bottom: 2.5rem;
+max-width: 600px;
+}
+
+.hero-buttons {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.hero-image {
+flex: 1;
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.hero-image img {
+width: 100%;
+height: auto;
+display: block;
+transition: transform 0.5s ease;
+}
+
+.hero-image:hover img {
+transform: scale(1.03);
+}
+
+/* Stats Bar - Palestinian Flag Colors */
+.stats-bar {
+background: linear-gradient(90deg, #000000 0%, #007a3d 50%, #ce1126 100%);
+color: white;
+padding: 40px 0;
+margin-top: -1px;
+}
+
+.stats-container {
+display: flex;
+justify-content: space-around;
+text-align: center;
+flex-wrap: wrap;
+gap: 30px;
+}
+
+.stat h3 {
+font-size: 2.8rem;
+margin-bottom: 5px;
+color: white;
+}
+
+.stat p {
+font-size: 1rem;
+opacity: 0.9;
+margin-bottom: 10px;
+}
+
+.progress-bar {
+width: 200px;
+height: 10px;
+background-color: rgba(255,255,255,0.2);
+border-radius: 5px;
+margin: 0 auto;
+overflow: hidden;
+}
+
+.progress-fill {
+height: 100%;
+background-color: white;
+border-radius: 5px;
+width: 37%;
+}
+
+/* About Section */
+.about-content {
+display: flex;
+align-items: center;
+gap: 60px;
+margin-top: 40px;
+}
+
+.about-text {
+flex: 1;
+}
+
+.about-text p {
+font-size: 1.1rem;
+margin-bottom: 1.5rem;
+color: #444;
+}
+
+.about-image {
+flex: 1;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about-image img {
+width: 100%;
+height: auto;
+display: block;
+}
+
+/* Mission Section */
+.mission-cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px;
+margin-top: 40px;
+}
+
+.card {
+background: white;
+padding: 30px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+border-top: 5px solid #007a3d;
+}
+
+.card:hover {
+transform: translateY(-10px);
+box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+font-size: 2.5rem;
+color: #007a3d;
+margin-bottom: 20px;
+}
+
+.card h3 {
+color: #000;
+margin-bottom: 15px;
+}
+
+/* Donation Section */
+.donation-options {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+margin: 40px 0 30px;
+}
+
+.donation-amount {
+padding: 15px 25px;
+background-color: #f1f8ff;
+border: 2px solid #b6d4fe;
+border-radius: 10px;
+font-size: 1.2rem;
+font-weight: 600;
+color: #000;
+cursor: pointer;
+transition: all 0.3s;
+}
+
+.donation-amount:hover {
+background-color: #d0e3ff;
+border-color: #007a3d;
+}
+
+.donation-amount.active {
+background-color: #007a3d;
+color: white;
+border-color: #007a3d;
+}
+
+.custom-amount {
+text-align: center;
+margin-bottom: 40px;
+}
+
+.custom-amount label {
+display: block;
+margin-bottom: 10px;
+font-weight: 600;
+}
+
+#customAmount {
+padding: 15px;
+width: 250px;
+max-width: 80%;
+border: 2px solid #ccc;
+border-radius: 10px;
+font-size: 1.1rem;
+text-align: center;
+transition: border-color 0.3s;
+}
+
+#customAmount:focus {
+border-color: #007a3d;
+outline: none;
+}
+
+.donation-platforms h3 {
+text-align: center;
+margin-bottom: 30px;
+color: #000;
+}
+
+.platform-cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 25px;
+margin-bottom: 50px;
+}
+
+.platform-card {
+background: white;
+padding: 30px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+border: 2px solid transparent;
+transition: all 0.3s ease;
+display: block;
+color: inherit;
+}
+
+.platform-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+border-color: #007a3d;
+}
+
+#paypal .platform-card i { color: #003087; }
+#bank .platform-card i { color: #007a3d; }
+#crypto .platform-card i { color: #f7931a; }
+
+.platform-card i {
+font-size: 3rem;
+margin-bottom: 20px;
+}
+
+.platform-card h4 {
+margin-bottom: 10px;
+color: #000;
+}
+
+.platform-card p {
+color: #666;
+font-size: 0.95rem;
+margin-bottom: 20px;
+}
+
+.platform-link {
+color: #007a3d;
+font-weight: 600;
+display: inline-flex;
+align-items: center;
+gap: 5px;
+}
+
+.bank-details {
+background-color: #f1f8ff;
+padding: 30px;
+border-radius: 15px;
+margin-top: 30px;
+border-left: 5px solid #007a3d;
+display: none;
+}
+
+.details-box {
+background: white;
+padding: 20px;
+border-radius: 10px;
+margin-top: 20px;
+}
+
+.details-box p {
+margin-bottom: 10px;
+border-bottom: 1px dashed #eee;
+padding-bottom: 10px;
+}
+
+.details-box p:last-child {
+border-bottom: none;
+}
+
+.disclaimer {
+text-align: center;
+font-style: italic;
+color: #777;
+margin-top: 40px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+
+/* Footer */
+.footer {
+background: linear-gradient(90deg, #000000 0%, #111 100%);
+color: #ccc;
+padding: 60px 0 30px;
+}
+
+.footer-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 40px;
+}
+
+.footer-info .logo {
+color: white;
+margin-bottom: 20px;
+}
+
+.footer-info p {
+margin-bottom: 25px;
+max-width: 300px;
+}
+
+.social-links {
+display: flex;
+gap: 15px;
+}
+
+.social-links a {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 40px;
+height: 40px;
+background-color: rgba(255,255,255,0.1);
+border-radius: 50%;
+color: white;
+transition: all 0.3s;
+}
+
+.social-links a:hover {
+background-color: #007a3d;
+transform: translateY(-3px);
+}
+
+.footer-links h4, .footer-contact h4 {
+color: white;
+margin-bottom: 25px;
+font-size: 1.2rem;
+}
+
+.footer-links ul {
+list-style: none;
+}
+
+.footer-links li {
+margin-bottom: 12px;
+}
+
+.footer-links a {
+color: #aaa;
+transition: color 0.3s;
+}
+
+.footer-links a:hover {
+color: #ce1126;
+padding-left: 5px;
+}
+
+.footer-contact p {
+margin-bottom: 15px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+.hero-container, .about-content {
+flex-direction: column;
+text-align: center;
+}
+.hero h1 { font-size: 2.8rem; }
+.section-title { font-size: 2.2rem; }
+.hero-buttons { justify-content: center; }
+}
+
+@media (max-width: 768px) {
+.nav-menu {
+position: fixed;
+top: 80px;
+right: -100%;
+flex-direction: column;
+background-color: white;
+width: 100%;
+text-align: center;
+transition: 0.3s;
+box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+padding: 20px 0;
+}
+.nav-menu.active {
+right: 0;
+}
+.nav-menu li {
+margin: 15px 0;
+}
+.hamburger {
+display: block;
+}
+.hero h1 { font-size: 2.4rem; }
+.hero .lead { font-size: 1.1rem; }
+.stats-container { flex-direction: column; gap: 30px; }
+.platform-cards { grid-template-columns: 1fr; }
+}
+
+Script.js
+
+// Mobile Navigation Toggle
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.querySelector('.nav-menu');
+
+hamburger.addEventListener('click', () => {
+navMenu.classList.toggle('active');
+hamburger.innerHTML = navMenu.classList.contains('active')
+? '<i class="fas fa-times"></i>'
+: '<i class="fas fa-bars"></i>';
+});
+
+// Close mobile menu when clicking a link
+document.querySelectorAll('.nav-menu a').forEach(n => n.addEventListener('click', () => {
+navMenu.classList.remove('active');
+hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+}));
+
+// Donation Amount Selection
+const donationAmounts = document.querySelectorAll('.donation-amount');
+const customAmountInput = document.getElementById('customAmount');
+
+donationAmounts.forEach(button => {
+button.addEventListener('click', () => {
+// Remove active class from all buttons
+donationAmounts.forEach(btn => btn.classList.remove('active'));
+// Add active class to clicked button
+button.classList.add('active');
+// Update custom input to reflect selected amount
+customAmountInput.value = button.getAttribute('data-amount');
+});
+});
+
+// Custom amount input clears preset buttons
+customAmountInput.addEventListener('input', () => {
+donationAmounts.forEach(btn => btn.classList.remove('active'));
+});
+
+// Bank Details Toggle
+const bankCard = document.getElementById('bank');
+const bankDetails = document.getElementById('bank-details');
+
+if(bankCard && bankDetails) {
+bankCard.addEventListener('click', (e) => {
+if(bankCard.getAttribute('href') === '#bank-details') {
+e.preventDefault();
+}
+// Hide crypto if open
+cryptoDetails.style.display = 'none';
+// Toggle bank details
+const isHidden = bankDetails.style.display === 'none' || bankDetails.style.display === '';
+bankDetails.style.display = isHidden ? 'block' : 'none';
+
+if(isHidden) {
+bankDetails.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+});
+}
+
+// Crypto Details Toggle
+const cryptoCard = document.getElementById('crypto');
+const cryptoDetails = document.getElementById('crypto-details');
+
+if(cryptoCard && cryptoDetails) {
+cryptoCard.addEventListener('click', (e) => {
+if(cryptoCard.getAttribute('href') === '#crypto-details') {
+e.preventDefault();
+}
+// Hide bank if open
+bankDetails.style.display = 'none';
+// Toggle crypto details
+const isHidden = cryptoDetails.style.display === 'none' || cryptoDetails.style.display === '';
+cryptoDetails.style.display = isHidden ? 'block' : 'none';
+
+if(isHidden) {
+cryptoDetails.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+});
+}
+
+// Update Current Year in Footer
+document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+// Animated Counter for Funds Raised
+function animateCounter(elementId, start, end, duration) {
+let startTimestamp = null;
+const element = document.getElementById(elementId);
+const step = (timestamp) => {
+if (!startTimestamp) startTimestamp = timestamp;
+const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+const value = Math.floor(progress * (end - start) + start);
+element.textContent = '€' + value.toLocaleString();
+if (progress < 1) {
+window.requestAnimationFrame(step);
+}
+};
+window.requestAnimationFrame(step);
+}
+
+// Trigger counter animation when stats section is visible
+const observerOptions = {
+root: null,
+rootMargin: '0px',
+threshold: 0.3
+};
+
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+const currentText = entry.target.querySelector('h3').textContent;
+const currentValue = parseInt(currentText.replace(/[€,]/g, ''));
+if (!isNaN(currentValue)) {
+animateCounter('fundsRaised', 0, currentValue, 2000);
+}
+observer.unobserve(entry.target);
+}
+});
+}, observerOptions);
+
+const statsSection = document.querySelector('.stats-bar');
+if(statsSection) {
+observer.observe(statsSection);
+}
+
+// Auto-hide details when clicking another donation method
+document.querySelectorAll('.platform-card').forEach(card => {
+card.addEventListener('click', function() {
+const allDetails = document.querySelectorAll('.bank-details');
+allDetails.forEach(detail => {
+detail.style.display = 'none';
+});
+});
+});
